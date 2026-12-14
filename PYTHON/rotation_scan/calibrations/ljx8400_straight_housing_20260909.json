@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "calibration_id": "ljx8400_straight_housing_20260909",
+  "head_model": "LJ-X8400",
+  "head_serial_number": "C8910108",
+  "controller_serial_number": "8A910383",
+  "mounting_preset": "Straight (0°)",
+  "scanner_tilt_degrees": 0.0,
+  "measurement_datum": "Turntable rotation centre to the operator-selected scanner-housing point; every later measurement must use exactly the same housing point and direction.",
+  "reference_physical_distance_mm": 432.0,
+  "reference_processed_axis_coordinate_mm": 47.590550031714955,
+  "evidence": {
+    "reference_session": "sessions/scan_20260909_113133",
+    "reference_object": "76 mm outside-diameter cylinder",
+    "processed_axis_method": "known-cylinder polar second-moment identity",
+    "processed_axis_section_p10_p90_mm": [47.478707, 47.706512],
+    "processed_axis_eligible_sections": 2958,
+    "physical_distance_confirmed_same_scan_position": true,
+    "physical_distance_measurement_date": "2026-09-09",
+    "physical_distance_uncertainty_mm": null,
+    "controller_geometry_settings_read_immediately_after_capture": {
+      "active_program": 0,
+      "measurement_range_z_raw_hex": "00 00 f4 01 00 00 00 00",
+      "reverse_x": false,
+      "reverse_z": false,
+      "shift_x_mm": 0.0,
+      "shift_z_mm": 0.0,
+      "tilt_correction_enabled": false,
+      "height_correction_enabled": false
+    },
+    "historical_coordinate_warning": "The 2026-09-08 reference resolved 87.513561 mm but its surface depth differs by about 39.34 mm and its geometry-setting snapshot was not recorded; do not pair that coordinate with the 432.0 mm measurement.",
+    "independent_validation_complete": false,
+    "trusted_metric_volume": false
+  }
+}

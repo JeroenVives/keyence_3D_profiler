@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Local environments and editor state
+.venv/
+.vscode/
+.idea/
+
+# Generated scanner output
+diagnostics/
+sessions/
+*.npz
+*.npy
+
+# KEYENCE-provided files: install locally according to vendor licence terms
+vendor/ljx/LJX8_IF.dll
+vendor/ljx/LJXAwrap.py
+docs/LJ-X8000A_Communication_Library_Reference_Manual.pdf
+docs/sample_HowToCallFunctions.py
+docs/sample_ImageAcquisition.py
+

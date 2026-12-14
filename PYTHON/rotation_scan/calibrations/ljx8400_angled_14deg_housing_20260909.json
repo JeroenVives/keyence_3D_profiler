@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "calibration_id": "ljx8400_angled_14deg_housing_20260909_v3_center_73_94mm",
+  "head_model": "LJ-X8400",
+  "head_serial_number": "C8910108",
+  "controller_serial_number": "8A910383",
+  "mounting_preset": "Angled (+14°)",
+  "scanner_tilt_degrees": 14.0,
+  "measurement_datum": "Turntable rotation centre to the operator-selected scanner-housing point; every later measurement must use exactly the same housing point and direction.",
+  "reference_physical_distance_mm": 432.0,
+  "reference_processed_axis_coordinate_mm": 60.11323448929893,
+  "evidence": {
+    "reference_session": "sessions/scan_20260909_161359",
+    "reference_display_name": "hoge_pringles_angled",
+    "reference_object": "73.94 mm centre outside-diameter cylinder",
+    "processed_axis_method": "known-cylinder polar second-moment identity after +14 degree scanner-plane correction; robust median over the central 10 percent of eligible physical height because 73.94 mm is specified at the cylinder centre",
+    "processed_axis_section_p10_p90_mm": [60.07839236222997, 60.19033229185909],
+    "processed_axis_eligible_sections": 315,
+    "processed_axis_reference_height_selection": "central 10 percent of 3152 eligible sections",
+    "physical_distance_confirmed_same_scan_position": true,
+    "physical_distance_measurement_date": "2026-09-09",
+    "physical_distance_uncertainty_mm": null,
+    "controller_geometry_settings_read_immediately_after_capture": {
+      "active_program": 0,
+      "measurement_range_z_raw_hex": "00 00 f4 01 00 00 00 00",
+      "reverse_x": false,
+      "reverse_z": false,
+      "shift_x_mm": 0.0,
+      "shift_z_mm": 0.0,
+      "tilt_correction_enabled": false,
+      "height_correction_enabled": false
+    },
+    "independent_validation_complete": false,
+    "trusted_metric_volume": false,
+    "supersedes": "The initial calibration incorrectly assumed 76 mm and resolved 61.1898603855805 mm. An intermediate 73.94 mm whole-height fit resolved 60.1592074487551 mm, but the supplied diameter is specified at the cylinder centre. Artifacts embedding either value are superseded.",
+    "limitations": "Valid only for the fixed +14 degree mounting and repeatable housing datum. The 73.94 mm diameter is specified at the cylinder centre. Lateral laser-plane offset and full alignment remain uncalibrated."
+  }
+}

@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.vscode/
+.idea/
+
+# Local KEYENCE SDKs
+/PYTHON/LJSwrap.py
+/PYTHON/libljscom.so
+/PYTHON/rotation_scan/vendor/ljx/*
+!/PYTHON/rotation_scan/vendor/ljx/README.md
+*.dll
+
+# Local acquisition and derived data
+diagnostics/
+sessions/
+*.npz
+*.npy
+*.ply
+*.pcd
