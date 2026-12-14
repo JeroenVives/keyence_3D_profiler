@@ -26,11 +26,7 @@ is not required to continue.
 
 ## Start here
 
-On the current computer, open this folder as the Codex workspace:
-
-```text
-C:\Users\u0110583\Downloads\LJ-S_PyLib_1_0_0_0-01\PYTHON\rotation_scan
-```
+Open `PYTHON/rotation_scan` from your local clone as the Codex workspace.
 
 Then run:
 

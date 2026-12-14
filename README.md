@@ -7,25 +7,29 @@ Python tools for KEYENCE 3D laser profiling.
 | LJ-S | `PYTHON/multi_scan_volume.py` | `LJSwrap.py` and `LJS8_IF.dll` in `PYTHON/` on Windows |
 | LJ-X8000A with LJ-X8400 | `PYTHON/rotation_scan/rotation_scan_app.py` | The matching LJ-X Python wrapper and `LJX8_IF.dll` in `PYTHON/rotation_scan/vendor/ljx/` |
 
-Use 64-bit Python 3.11 with Tkinter. From the repository root, install the Python dependencies in your environment.
+## Set up a fresh clone on Windows
+
+Install Git and 64-bit Python 3.11 with Tkinter. Clone the repository in PowerShell, then create your own virtual environment.
 
 ```powershell
-python -m pip install -r PYTHON/rotation_scan/requirements.txt
+git clone https://github.com/JonasLannoo/keyence_3D_profiler.git
+cd keyence_3D_profiler
+py -3.11 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m unittest discover -s PYTHON/rotation_scan/tests
 ```
 
-Install the files from the KEYENCE Python Communication Library for your controller. The local SDK files are ignored by Git and need to be installed separately after cloning. See the [LJ-X SDK setup](PYTHON/rotation_scan/vendor/ljx/README.md) for the rotation scanner.
+The tests run without a scanner or the KEYENCE SDK.
 
-Run the application for your controller from the repository root.
+## Connect a scanner
+
+Download and extract the KEYENCE Python Communication Library that matches your hardware. Copy the files to the location in the table above, keeping the wrapper and DLL from the same release. The SDK files are local to each clone. [LJ-S downloads](https://www.keyence.eu/support/user/measure/lj-s8000_pc/software/) · [LJ-X downloads](https://www.keyence.eu/support/user/measure/lj-x8000a/software/) · [LJ-X SDK setup](PYTHON/rotation_scan/vendor/ljx/README.md)
+
+From the repository root, run the command for your controller.
 
 ```powershell
-python PYTHON/multi_scan_volume.py
-python PYTHON/rotation_scan/rotation_scan_app.py
+.\.venv\Scripts\python.exe PYTHON/multi_scan_volume.py
+.\.venv\Scripts\python.exe PYTHON/rotation_scan/rotation_scan_app.py
 ```
 
-See the [rotation scanner guide](PYTHON/rotation_scan/README.md) for its workflow. Its handoff and validation files record the history of the original rotation scanner project.
-
-Run the rotation scanner's offline tests with:
-
-```powershell
-python -m unittest discover -s PYTHON/rotation_scan/tests
-```
+The supplied LJ-X calibrations are tied to the original scanner and mounting. For different hardware or a different mounting, use the app's reference-scan calibration workflow. [Rotation scanner guide](PYTHON/rotation_scan/README.md)
